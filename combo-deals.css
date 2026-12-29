@@ -1,0 +1,51 @@
+.back-link { color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; }
+.back-link:hover { color: var(--coral); }
+.combo-hero { align-items: center; background: var(--ink); border-radius: 18px; color: #fff; display: flex; justify-content: space-between; overflow: hidden; padding: 38px 36px 40px; position: relative; }
+.combo-hero:after { border: 1px solid rgba(255,255,255,.12); border-radius: 50%; content: ""; height: 270px; position: absolute; right: 12%; top: -150px; width: 270px; }
+.combo-hero h1 { font-size: clamp(35px, 6vw, 58px); }
+.combo-hero h1 em { color: #f2bf87; font-style: normal; }
+.combo-hero p:last-child { color: #bac1d1; font-size: 14px; line-height: 1.55; margin: 18px 0 0; max-width: 390px; }
+.combo-badge { align-items: center; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; color: #f2bf87; display: flex; flex-direction: column; height: 122px; justify-content: center; transform: rotate(9deg); width: 122px; }
+.combo-badge strong { color: #fff; font-family: "Playfair Display", Georgia, serif; font-size: 30px; line-height: 1; }
+.combo-badge span { font-size: 9px; letter-spacing: 1.2px; line-height: 1.4; margin-top: 5px; text-align: center; }
+.combo-section { padding: 37px 0 55px; }
+.combo-section-heading { align-items: end; display: flex; justify-content: space-between; margin-bottom: 22px; }
+.combo-section-heading h2 { font-size: 34px; letter-spacing: -1px; }
+.combo-controls { align-items: center; display: grid; gap: 10px; grid-template-columns: 1fr auto 180px; margin-bottom: 22px; }
+.combo-filter-label { color: var(--muted); font-size: 12px; font-weight: 700; }
+.combo-select { background: #fff; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); padding: 12px; }
+.combo-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+.combo-card { background: var(--card); border: 1px solid var(--line); border-radius: 13px; overflow: hidden; }
+.combo-card-top { align-items: center; display: flex; gap: 8px; padding: 12px 14px 0; }
+.combo-number { color: var(--muted); font-size: 11px; font-weight: 700; }
+.combo-category { color: var(--muted); font-size: 10px; text-transform: uppercase; }
+.combo-discount { background: var(--coral-soft); border-radius: 4px; color: var(--coral); font-size: 10px; font-weight: 700; margin-left: auto; padding: 5px 7px; }
+.combo-bottles { align-items: end; background: linear-gradient(145deg, #eef1ed, #dce5d8); display: flex; height: 145px; justify-content: center; padding-bottom: 17px; }
+.combo-bottle { background: linear-gradient(90deg, #823e2f, #bc6e47 45%, #733326); border-radius: 6px 6px 10px 10px; box-shadow: 7px 8px 9px rgba(0,0,0,.13); height: 91px; position: relative; width: 39px; }
+.combo-bottle:before { background: inherit; border-radius: 4px 4px 0 0; content: ""; height: 27px; left: 8px; position: absolute; top: -24px; width: 23px; }
+.combo-bottle:after { background: #f5dfb1; content: ""; height: 23px; left: 4px; position: absolute; top: 37px; width: 31px; }
+.combo-bottle--second { background: linear-gradient(90deg, #46273e, #7a3d59 50%, #321b34); height: 103px; width: 43px; }
+.combo-plus { color: var(--coral); font-family: Georgia, serif; font-size: 28px; margin: 0 13px 15px; }
+.combo-info { padding: 14px 14px 16px; }
+.combo-info h3 { font-size: 13px; line-height: 1.3; margin: 0 0 2px; }
+.combo-info p { color: var(--muted); font-size: 10px; margin: 0 0 9px; }
+.combo-price-row { align-items: baseline; border-top: 1px solid var(--line); display: flex; gap: 8px; margin-top: 12px; padding-top: 12px; }
+.combo-price-row strong { font-size: 21px; }
+.combo-regular { color: #a4a8b2; font-size: 11px; text-decoration: line-through; }
+.combo-meta { color: var(--coral); display: flex; font-size: 10px; font-weight: 700; justify-content: space-between; margin-top: 7px; }
+.combo-note { color: var(--muted); font-size: 11px; line-height: 1.5; margin: 22px 0 0; }
+@media (min-width: 650px) {
+  .combo-grid { grid-template-columns: repeat(3, 1fr); }
+  .combo-bottles { height: 175px; }
+  .combo-bottle { height: 112px; width: 47px; }
+  .combo-bottle--second { height: 124px; width: 51px; }
+}
+@media (max-width: 560px) {
+  .combo-hero { padding: 30px 22px 32px; }
+  .combo-badge { height: 92px; width: 92px; }
+  .combo-badge strong { font-size: 24px; }
+  .combo-badge span { font-size: 7px; }
+  .combo-controls { grid-template-columns: 1fr; }
+  .combo-filter-label { margin-top: 3px; }
+  .combo-select { width: 100%; }
+}
