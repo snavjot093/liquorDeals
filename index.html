@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111827" />
+    <title>Pour & Save | Weekly Deals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Pour and Save home">
+          <span class="brand-mark">P</span>
+          <span>pour<span class="brand-accent">&</span>save</span>
+        </a>
+        <button class="icon-button" id="savedButton" aria-label="Show saved deals">
+          <span aria-hidden="true">♡</span>
+          <span class="saved-count" id="savedCount">0</span>
+        </button>
+        <a class="combo-link" href="combo-deals.html">Combo deals</a>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">This week at your neighborhood shop</p>
+          <h1>Good bottles.<br /><em>Better prices.</em></h1>
+          <p class="hero-text">Fresh deals on the bottles you love, available while supplies last.</p>
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span>SHOP</span>
+          <strong>LOCAL</strong>
+          <span>DRINK WELL</span>
+        </div>
+      </section>
+
+      <section class="store-note" aria-label="Store information">
+        <span class="status-dot"></span>
+        <span><strong>Open today</strong> · 10:00 AM – 10:00 PM</span>
+        <span class="note-divider"></span>
+        <span>Pickup available</span>
+      </section>
+
+      <section class="deals-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated for you</p>
+            <h2>Weekly deals</h2>
+          </div>
+          <span class="deal-total" id="dealTotal">6 bottles</span>
+        </div>
+
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search bottles, brands..." />
+        </label>
+
+        <div class="filters" role="tablist" aria-label="Deal categories">
+          <button class="filter active" data-category="all" role="tab">All deals</button>
+          <button class="filter" data-category="whiskey" role="tab">Whiskey</button>
+          <button class="filter" data-category="wine" role="tab">Wine</button>
+          <button class="filter" data-category="beer" role="tab">Beer</button>
+          <button class="filter" data-category="spirits" role="tab">Spirits</button>
+        </div>
+
+        <div class="deal-grid" id="dealGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No bottles match that search. Try another pour.</p>
+      </section>
+
+      <footer>
+        <p>21+ only · Please enjoy responsibly</p>
+        <p class="footer-brand">pour<span class="brand-accent">&</span>save</p>
+      </footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111827" />
+    <title>Pour & Save | Combo Deals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="combo-deals.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Pour and Save home">
+          <span class="brand-mark">P</span>
+          <span>pour<span class="brand-accent">&</span>save</span>
+        </a>
+        <a class="back-link" href="index.html">All deals</a>
+      </header>
+
+      <section class="combo-hero">
+        <div>
+          <p class="eyebrow">Mix, match, save</p>
+          <h1>Two good bottles.<br /><em>One better bundle.</em></h1>
+          <p>Curated pairings from current inventory, priced with a minimum 25% gross margin.</p>
+        </div>
+        <div class="combo-badge" aria-hidden="true">
+          <strong>25%</strong>
+          <span>MINIMUM<br />MARGIN</span>
+        </div>
+      </section>
+
+      <section class="combo-section" aria-labelledby="combo-heading">
+        <div class="combo-section-heading">
+          <div>
+            <p class="eyebrow">Current inventory</p>
+            <h2 id="combo-heading">Combo deals</h2>
+          </div>
+          <span class="deal-total" id="comboTotal">Loading…</span>
+        </div>
+
+        <div class="combo-controls">
+          <label class="search-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input id="comboSearch" type="search" placeholder="Search bottles or types..." />
+          </label>
+          <label class="combo-filter-label" for="comboType">Category</label>
+          <select id="comboType" class="combo-select">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+
+        <div class="combo-grid" id="comboGrid" aria-live="polite"></div>
+        <p class="empty-state" id="comboEmpty" hidden>No qualifying combo deals match that search.</p>
+        <p class="combo-note">Bundle prices are calculated from the buying prices in the current inventory data and are not set below a 25% gross margin.</p>
+      </section>
+
+      <footer>
+        <p>21+ only · Please enjoy responsibly</p>
+        <p class="footer-brand">pour<span class="brand-accent">&</span>save</p>
+      </footer>
+    </main>
+    <script src="combo-deals.js"></script>
+  </body>
+</html>
